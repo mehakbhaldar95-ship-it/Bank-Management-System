@@ -1,0 +1,5 @@
+
+*.class
+customers.dat
+out/
+bin/
